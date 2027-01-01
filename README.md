@@ -1,5 +1,6 @@
 # gostrings 🚀
 
+[![Go CI](https://github.com/SanvithGG/gostrings/actions/workflows/go.yml/badge.svg)](https://github.com/SanvithGG/gostrings/actions/workflows/go.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/SanvithGG/gostrings.svg)](https://pkg.go.dev/github.com/SanvithGG/gostrings)
 [![Go Report Card](https://goreportcard.com/badge/github.com/SanvithGG/gostrings)](https://goreportcard.com/report/github.com/SanvithGG/gostrings)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
